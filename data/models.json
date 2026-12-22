@@ -27,7 +27,7 @@
     {
       "id": "aime",
       "inEci": true,
-      "models": 231,
+      "models": 232,
       "randomBaseline": 0.1,
       "releaseDate": "2024-12-19",
       "scoreCeiling": 100,
@@ -111,7 +111,7 @@
     {
       "id": "arena_document",
       "inEci": false,
-      "models": 51,
+      "models": 53,
       "randomBaseline": null,
       "releaseDate": null,
       "scoreCeiling": null,
@@ -255,7 +255,7 @@
     {
       "id": "chess_puzzles",
       "inEci": true,
-      "models": 128,
+      "models": 129,
       "randomBaseline": 4.96,
       "releaseDate": "2025-12-10",
       "scoreCeiling": 100,
@@ -399,7 +399,7 @@
     {
       "id": "ebr_bench",
       "inEci": true,
-      "models": 43,
+      "models": 44,
       "randomBaseline": 0,
       "releaseDate": "2026-07-01",
       "scoreCeiling": 100,
@@ -459,7 +459,7 @@
     {
       "id": "frontier_code",
       "inEci": true,
-      "models": 53,
+      "models": 54,
       "randomBaseline": 0,
       "releaseDate": "2026-06-08",
       "scoreCeiling": 100,
@@ -519,7 +519,7 @@
     {
       "id": "frontiermath_tier_4_v2",
       "inEci": true,
-      "models": 99,
+      "models": 100,
       "randomBaseline": 0,
       "releaseDate": "2026-06-12",
       "scoreCeiling": 100,
@@ -531,7 +531,7 @@
     {
       "id": "frontiermath_tiers_1_3_v2",
       "inEci": true,
-      "models": 127,
+      "models": 128,
       "randomBaseline": 0,
       "releaseDate": "2026-06-12",
       "scoreCeiling": 95,
@@ -543,7 +543,7 @@
     {
       "id": "furniture_assembly",
       "inEci": true,
-      "models": 58,
+      "models": 59,
       "randomBaseline": 30,
       "releaseDate": "2026-09-23",
       "scoreCeiling": 100,
@@ -591,7 +591,7 @@
     {
       "id": "gpqa_diamond",
       "inEci": true,
-      "models": 231,
+      "models": 232,
       "randomBaseline": 25,
       "releaseDate": "2023-11-20",
       "scoreCeiling": 97,
@@ -783,7 +783,7 @@
     {
       "id": "mirrorcode",
       "inEci": true,
-      "models": 54,
+      "models": 56,
       "randomBaseline": 0,
       "releaseDate": "2026-06-26",
       "scoreCeiling": 100,
@@ -903,7 +903,7 @@
     {
       "id": "precision_chess",
       "inEci": false,
-      "models": 35,
+      "models": 36,
       "randomBaseline": 0,
       "releaseDate": "2026-12-18",
       "scoreCeiling": 100,
@@ -975,7 +975,7 @@
     {
       "id": "simpleqa_verified",
       "inEci": true,
-      "models": 126,
+      "models": 127,
       "randomBaseline": 0,
       "releaseDate": "2025-09-09",
       "scoreCeiling": 100,
@@ -1047,7 +1047,7 @@
     {
       "id": "swe_atlas_codebase_qna",
       "inEci": false,
-      "models": 14,
+      "models": 15,
       "randomBaseline": null,
       "releaseDate": null,
       "scoreCeiling": null,
@@ -1297,7 +1297,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-22T07:56:58.920Z",
+  "generatedAt": "2026-12-22T20:01:10.422Z",
   "models": [
     {
       "benchmarks": {
@@ -5909,7 +5909,7 @@
         "totalB": 32.76
       },
       "pricing": {
-        "cachedInputPerMTok": 0.050113,
+        "cachedInputPerMTok": 0.08,
         "inputPerMTok": 0.14944748,
         "outputPerMTok": 0.59
       },
@@ -9368,7 +9368,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1424.7,
+          "score": 1424.2,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -12773,7 +12773,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1435.5,
+          "score": 1437.4,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -18461,7 +18461,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1514,
+          "score": 1513.2,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -22112,6 +22112,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "mirrorcode",
+          "score": 18.89,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "webdev_arena_elo",
           "score": 1494.89,
           "source": "epoch.ai",
@@ -22406,6 +22414,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "mirrorcode",
+          "score": 18.89,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "mystery_game_puzzles",
           "score": 22,
           "source": "epoch.ai",
@@ -22603,6 +22619,14 @@
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
+        },
+        {
+          "attribution": "third-party",
+          "league": "mirrorcode",
+          "score": 18.89,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
         },
         {
           "attribution": "third-party",
@@ -22913,6 +22937,14 @@
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "minutes"
+        },
+        {
+          "attribution": "third-party",
+          "league": "mirrorcode",
+          "score": 18.89,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
         },
         {
           "attribution": "third-party",
@@ -23283,7 +23315,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1506.2,
+          "score": 1506.8,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -23841,7 +23873,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1494.9,
+          "score": 1495,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -24359,7 +24391,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1465.1,
+          "score": 1464.8,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -25894,6 +25926,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "precision_chess",
+          "score": 38.83,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "simpleqa_verified",
           "score": 89.1,
           "source": "epoch.ai",
@@ -26914,7 +26954,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1449.4,
+          "score": 1449.7,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -27383,7 +27423,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1449.4,
+          "score": 1449.7,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -27892,7 +27932,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1482.2,
+          "score": 1482.3,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -28361,7 +28401,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1459.3,
+          "score": 1459.1,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -41989,8 +42029,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.006,
-        "inputPerMTok": 0.2907,
-        "outputPerMTok": 1.08
+        "inputPerMTok": 0.28,
+        "outputPerMTok": 1
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -42493,7 +42533,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.005987,
         "inputPerMTok": 0.24,
-        "outputPerMTok": 0.9
+        "outputPerMTok": 0.96
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -46816,7 +46856,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1414.9,
+          "score": 1414.8,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -47232,7 +47272,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1414.9,
+          "score": 1414.8,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -49266,7 +49306,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1443.1,
+          "score": 1442.9,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -49848,7 +49888,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.15,
         "inputPerMTok": 1.5,
-        "outputPerMTok": 9
+        "outputPerMTok": 7.5
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -49924,7 +49964,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1460.7,
+          "score": 1461.2,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -50834,7 +50874,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1455.4,
+          "score": 1455.2,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -51216,7 +51256,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1478.6,
+          "score": 1481.7,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -53692,11 +53732,11 @@
     },
     {
       "benchmarks": {
-        "aime": null,
+        "aime": 100,
         "arc_agi_2": null,
         "eci": null,
         "fiction_live": null,
-        "gpqa_diamond": null,
+        "gpqa_diamond": 93.62,
         "swe_bench_pro": null,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
@@ -53742,6 +53782,8 @@
         "outputPerMTok": 7.5
       },
       "provenance": {
+        "benchmarks.aime": "epoch.ai",
+        "benchmarks.gpqa_diamond": "epoch.ai",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
@@ -53756,12 +53798,78 @@
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
+        "scores": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-12-18",
       "releaseDatePrecision": "day",
       "retiredAt": null,
-      "scores": [],
+      "scores": [
+        {
+          "attribution": "third-party",
+          "league": "aime",
+          "score": 100,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "chess_puzzles",
+          "score": 76,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "ebr_bench",
+          "score": 60.95,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "frontiermath_tier_4_v2",
+          "score": 87.8,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "frontiermath_tiers_1_3_v2",
+          "score": 88.77,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "furniture_assembly",
+          "score": 76.67,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "gpqa_diamond",
+          "score": 93.62,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "simpleqa_verified",
+          "score": 72.7,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        }
+      ],
       "slug": "google-gemini-helium",
       "trainingComputeFlop": null,
       "vendorId": "google"
@@ -54022,7 +54130,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_to_video",
-          "score": 1488.3,
+          "score": 1488.9,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -54030,7 +54138,7 @@
         {
           "attribution": "third-party",
           "league": "arena_text_to_video",
-          "score": 1513.3,
+          "score": 1513.2,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -54111,7 +54219,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_to_video",
-          "score": 1507.7,
+          "score": 1510.8,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -54119,7 +54227,7 @@
         {
           "attribution": "third-party",
           "league": "arena_text_to_video",
-          "score": 1539.4,
+          "score": 1539,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -54127,7 +54235,7 @@
         {
           "attribution": "third-party",
           "league": "arena_video_edit",
-          "score": 1390.7,
+          "score": 1387.6,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -54210,7 +54318,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_to_video",
-          "score": 1468.9,
+          "score": 1470.3,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -54218,7 +54326,7 @@
         {
           "attribution": "third-party",
           "league": "arena_text_to_video",
-          "score": 1511.3,
+          "score": 1511.1,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -54226,7 +54334,7 @@
         {
           "attribution": "third-party",
           "league": "arena_video_edit",
-          "score": 1383.8,
+          "score": 1384.4,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -54717,7 +54825,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.04,
         "inputPerMTok": 0.0844,
-        "outputPerMTok": 0.184
+        "outputPerMTok": 0.2992
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -55215,9 +55323,9 @@
         "totalB": 25.81
       },
       "pricing": {
-        "cachedInputPerMTok": 0.0375,
-        "inputPerMTok": 0.075,
-        "outputPerMTok": 0.225
+        "cachedInputPerMTok": 0.031875,
+        "inputPerMTok": 0.06375,
+        "outputPerMTok": 0.19125
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -55460,7 +55568,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1435.1,
+          "score": 1434.7,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -55974,7 +56082,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_to_video",
-          "score": 1386.4,
+          "score": 1386.2,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -55982,7 +56090,7 @@
         {
           "attribution": "third-party",
           "league": "arena_text_to_video",
-          "score": 1361.3,
+          "score": 1361.2,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -56058,7 +56166,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_to_video",
-          "score": 1388.8,
+          "score": 1388.6,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -63266,7 +63374,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1463.4,
+          "score": 1462.7,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -63928,7 +64036,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1470.7,
+          "score": 1471.2,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -66497,7 +66605,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_to_video",
-          "score": 1493.4,
+          "score": 1498.2,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -66505,7 +66613,7 @@
         {
           "attribution": "third-party",
           "league": "arena_text_to_video",
-          "score": 1455,
+          "score": 1453.3,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -66513,7 +66621,7 @@
         {
           "attribution": "third-party",
           "league": "arena_video_edit",
-          "score": 1389.9,
+          "score": 1389,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -68023,7 +68131,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1437.1,
+          "score": 1437,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -70899,6 +71007,14 @@
       "scores": [
         {
           "attribution": "third-party",
+          "league": "arena_document",
+          "score": 1418.4,
+          "source": "lmarena",
+          "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
+          "unit": "elo"
+        },
+        {
+          "attribution": "third-party",
           "league": "critpt_v2",
           "score": 72,
           "source": "epoch.ai",
@@ -70988,6 +71104,14 @@
       "releaseDatePrecision": "day",
       "retiredAt": null,
       "scores": [
+        {
+          "attribution": "third-party",
+          "league": "arena_document",
+          "score": 1381.2,
+          "source": "lmarena",
+          "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
+          "unit": "elo"
+        },
         {
           "attribution": "third-party",
           "league": "critpt_v2",
@@ -77462,7 +77586,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1430.8,
+          "score": 1431.1,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -77786,7 +77910,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1450.4,
+          "score": 1450.3,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -79282,7 +79406,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": null,
+        "promptCaching": true,
         "reasoning": true,
         "structuredOutput": null,
         "toolCall": true
@@ -79334,16 +79458,17 @@
       "params": {
         "activeB": null,
         "confidence": "estimated",
-        "sizeTier": 1,
-        "sizeTierBasis": "naming",
+        "sizeTier": 2,
+        "sizeTierBasis": "price+naming",
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": null,
-        "inputPerMTok": null,
-        "outputPerMTok": null
+        "cachedInputPerMTok": 0.006,
+        "inputPerMTok": 0.3,
+        "outputPerMTok": 1.2
       },
       "provenance": {
+        "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "coding": "derived",
@@ -79353,6 +79478,9 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "scores": "derived",
@@ -80051,7 +80179,7 @@
       "firstSeenAt": "2026-12-02T11:59:37.138Z",
       "id": "nvidia/cosmos-reason2-8b",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 16384,
       "modalities": {
         "input": [
@@ -80079,6 +80207,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -80187,7 +80316,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/llama-3.1-nemotron-70b-instruct",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 8192,
       "modalities": {
         "input": [
@@ -80214,6 +80343,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -80257,7 +80387,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 4096,
       "modalities": {
         "input": [
@@ -80283,6 +80413,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -80323,7 +80454,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/llama-3.1-nemotron-ultra-253b",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 8192,
       "modalities": {
         "input": [
@@ -80349,6 +80480,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -80389,7 +80521,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/llama-3.3-nemotron-super-49b-v1",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 131072,
       "modalities": {
         "input": [
@@ -80416,6 +80548,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -80458,7 +80591,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/llama-3.3-nemotron-super-49b-v1.5",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 131072,
       "modalities": {
         "input": [
@@ -80485,6 +80618,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -80594,7 +80728,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/llama-nemotron-embed-vl-1b-v2",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 2048,
       "modalities": {
         "input": [
@@ -80621,6 +80755,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -80661,7 +80796,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/llama-nemotron-rerank-vl-1b-v2",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 4096,
       "modalities": {
         "input": [
@@ -80688,6 +80823,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -80793,7 +80929,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/nemotron-3-content-safety",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 4096,
       "modalities": {
         "input": [
@@ -80819,6 +80955,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -80859,7 +80996,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/nemotron-3-nano-30b-a3b",
       "knowledgeCutoff": "2025-06-25",
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 262144,
       "modalities": {
         "input": [
@@ -80878,8 +81015,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.012,
-        "inputPerMTok": 0.06,
-        "outputPerMTok": 0.24
+        "inputPerMTok": 0.05,
+        "outputPerMTok": 0.2
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -80887,6 +81024,7 @@
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -80896,11 +81034,11 @@
         "pricing.cachedInputPerMTok": "models.dev",
         "pricing.inputPerMTok": "models.dev",
         "pricing.outputPerMTok": "models.dev",
-        "releaseDate": "openrouter",
-        "releaseDatePrecision": "openrouter",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
       },
-      "releaseDate": "2025-12-14",
+      "releaseDate": "2025-12-15",
       "releaseDatePrecision": "day",
       "retiredAt": null,
       "scores": [],
@@ -80931,7 +81069,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 65536,
       "modalities": {
         "input": [
@@ -80960,6 +81098,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -81018,7 +81157,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/nemotron-3-super-120b-a12b",
       "knowledgeCutoff": "2025-06",
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 262144,
       "modalities": {
         "input": [
@@ -81036,7 +81175,7 @@
         "totalB": 123.61
       },
       "pricing": {
-        "cachedInputPerMTok": 0.025,
+        "cachedInputPerMTok": 0.0375,
         "inputPerMTok": 0.079125,
         "outputPerMTok": 0.422
       },
@@ -81047,6 +81186,7 @@
         "coding": "derived",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -81174,7 +81314,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/nemotron-3-ultra-550b-a55b",
       "knowledgeCutoff": "2025-09",
-      "license": null,
+      "license": "OpenMDW-1.1",
       "maxOutput": 128000,
       "modalities": {
         "input": [
@@ -81207,6 +81347,7 @@
         "coding": "derived",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -81473,7 +81614,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/nemotron-3.5-content-safety",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "OpenMDW-1.1",
       "maxOutput": 8192,
       "modalities": {
         "input": [
@@ -81501,6 +81642,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -81569,7 +81711,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/nemotron-3.5-lightning",
       "knowledgeCutoff": "2025-09",
-      "license": null,
+      "license": "OpenMDW-1.1",
       "maxOutput": 262144,
       "modalities": {
         "input": [
@@ -81599,6 +81741,7 @@
         "coding": "derived",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -81668,7 +81811,7 @@
       "firstSeenAt": "2026-10-21T06:33:54.826Z",
       "id": "nvidia/nemotron-3.5-super-120b-a12b",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "OpenMDW-1.1",
       "maxOutput": 131072,
       "modalities": {
         "input": [
@@ -81695,6 +81838,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -81835,7 +81979,7 @@
       "firstSeenAt": "2026-10-18T14:41:07.265Z",
       "id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "OpenMDW-1.1",
       "maxOutput": 8192,
       "modalities": {
         "input": [
@@ -81865,6 +82009,7 @@
         "capabilities.toolCall": "models.dev",
         "coding": "derived",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -81932,7 +82077,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/nemotron-cascade-2-30b-a3b",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 32768,
       "modalities": {
         "input": [
@@ -81958,6 +82103,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -81999,7 +82145,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/nemotron-content-safety-reasoning-4b",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 4096,
       "modalities": {
         "input": [
@@ -82025,6 +82171,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -82065,7 +82212,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/nemotron-mini-4b-instruct",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 8192,
       "modalities": {
         "input": [
@@ -82091,6 +82238,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -82131,7 +82279,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/nemotron-nano-12b-v2-vl",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 128000,
       "modalities": {
         "input": [
@@ -82160,6 +82308,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -82203,7 +82352,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/nemotron-nano-9b-v2",
       "knowledgeCutoff": "2024-09",
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 131072,
       "modalities": {
         "input": [
@@ -82231,6 +82380,7 @@
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -88916,7 +89066,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1403.5,
+          "score": 1403.1,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -89288,7 +89438,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1403.5,
+          "score": 1403.1,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -90101,7 +90251,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1403.5,
+          "score": 1403.1,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -94160,7 +94310,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1481.2,
+          "score": 1480.6,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -94603,7 +94753,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1403.2,
+          "score": 1403.4,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -95091,7 +95241,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1453.6,
+          "score": 1454.1,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -95575,7 +95725,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1479.8,
+          "score": 1477.7,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -96157,7 +96307,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1467.7,
+          "score": 1467.2,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -96626,7 +96776,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1466.6,
+          "score": 1469.2,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -109233,17 +109383,34 @@
       },
       "capabilities": {
         "promptCaching": true,
-        "reasoning": null,
+        "reasoning": true,
         "structuredOutput": null,
-        "toolCall": null
+        "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "swe_atlas_codebase_qna",
+          "score": 73.7,
+          "source": "models.dev",
+          "sourceUrl": "https://subq.ai/subq-savant-1-5",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "frontier_code",
+          "score": 31.1,
+          "source": "models.dev",
+          "sourceUrl": "https://subq.ai/subq-savant-1-5",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 4194304,
       "firstSeenAt": "2026-12-22T06:16:48.981Z",
       "id": "subquadratic/subq-savant-1.5",
       "knowledgeCutoff": null,
       "license": null,
-      "maxOutput": 32768,
+      "maxOutput": 4194304,
       "modalities": {
         "input": [
           "image",
@@ -109254,8 +109421,8 @@
           "text"
         ]
       },
-      "name": "Subq Savant 1.5",
-      "openWeights": null,
+      "name": "SubQ Savant 1.5",
+      "openWeights": false,
       "params": {
         "activeB": null,
         "confidence": "estimated",
@@ -109270,22 +109437,44 @@
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
-        "contextWindow": "openrouter",
-        "maxOutput": "openrouter",
-        "modalities": "openrouter",
-        "name": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "coding": "derived",
+        "contextWindow": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
         "params.sizeTier": "derived",
-        "pricing.cachedInputPerMTok": "openrouter",
-        "pricing.inputPerMTok": "openrouter",
-        "pricing.outputPerMTok": "openrouter",
-        "releaseDate": "vercel-gateway",
-        "releaseDatePrecision": "vercel-gateway",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "scores": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-12-21",
       "releaseDatePrecision": "day",
       "retiredAt": null,
-      "scores": [],
+      "scores": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "frontier_code",
+          "score": 31.1,
+          "source": "models.dev",
+          "sourceUrl": "https://subq.ai/subq-savant-1-5",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "swe_atlas_codebase_qna",
+          "score": 73.7,
+          "source": "models.dev",
+          "sourceUrl": "https://subq.ai/subq-savant-1-5",
+          "unit": "pct"
+        }
+      ],
       "slug": "subquadratic-subq-savant-1-5",
       "trainingComputeFlop": null,
       "vendorId": "subquadratic"
@@ -114669,7 +114858,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1417.4,
+          "score": 1417.6,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -115034,7 +115223,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1417.4,
+          "score": 1417.6,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -115694,7 +115883,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1417.4,
+          "score": 1417.6,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -115966,7 +116155,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1417.4,
+          "score": 1417.6,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -116588,7 +116777,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1452,
+          "score": 1451.7,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -117023,7 +117212,7 @@
         {
           "attribution": "third-party",
           "league": "arena_document",
-          "score": 1435.2,
+          "score": 1435.4,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -118233,7 +118422,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_to_video",
-          "score": 1455.2,
+          "score": 1451.2,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -118241,7 +118430,7 @@
         {
           "attribution": "third-party",
           "league": "arena_text_to_video",
-          "score": 1487.5,
+          "score": 1487.4,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -124155,43 +124344,43 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-22T07:56:58.920Z",
+      "fetchedAt": "2026-12-22T20:01:10.422Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-22T07:56:58.920Z",
-      "note": "ZIP 95 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 83 个；训练算力 362 行；去重后 464 个模型实体；合规拦截 1 个文件",
+      "fetchedAt": "2026-12-22T20:01:10.422Z",
+      "note": "ZIP 95 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 83 个；训练算力 362 行；去重后 465 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-22T07:56:58.920Z",
+      "fetchedAt": "2026-12-22T20:01:10.422Z",
       "note": "请求 388 个开源模型，成功 387，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-22T07:56:58.920Z",
-      "note": "7678 条（对话类 5251 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-22T20:01:10.422Z",
+      "note": "7691 条（对话类 5260 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2026-12-22T07:56:58.920Z",
+      "fetchedAt": "2026-12-22T20:01:10.422Z",
       "note": "Apache-2.0 / DATASHEET 明文「no copyrights on the data」。采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25）；跳过题目集换代前的 5 个（2024-06-24, 2024-07-26, 2024-08-31, 2024-11-25, 2025-04-02）——实测跨这个断点同一模型的 Coding 分中位差 27.6 分，不可同池。",
       "ok": true
     },
     "lmarena": {
-      "fetchedAt": "2026-12-22T07:56:58.920Z",
-      "note": "7/7 个分榜，共 367 条 Arena 分",
+      "fetchedAt": "2026-12-22T20:01:10.422Z",
+      "note": "7/7 个分榜，共 369 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-22T07:56:58.920Z",
-      "note": "models.json 734 条；api.json 330 provider / 10736 条；benchmarks[] 1807 条，已拦截 AA 血缘 202 条，非编程口径跳过 950 条",
+      "fetchedAt": "2026-12-22T20:01:10.422Z",
+      "note": "models.json 735 条；api.json 330 provider / 10766 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-22T07:56:58.920Z",
-      "note": "488 条；已剔除 artificial_analysis 230 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-22T20:01:10.422Z",
+      "note": "488 条；已剔除 artificial_analysis 229 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -124200,8 +124389,8 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-22T07:56:58.920Z",
-      "note": "566 条（language 330 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-22T20:01:10.422Z",
+      "note": "568 条（language 330 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
