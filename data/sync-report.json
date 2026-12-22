@@ -3,8 +3,8 @@
   "coding": {
     "_note": "ModelRecord.coding[] 的落地情况。一个赛制一条成绩，跨赛制永不混算。byLeague 是「该赛制覆盖了几个模型」，各赛制之间会重叠（一个模型可以有多条成绩）。flagship 是广场首屏当家门面的命中率——全站覆盖率会被长尾微调模型稀释，首屏才是用户真正看到的东西；without 如实列出仍然没有任何编程成绩的门面。modelsOnlyElo 是只有 WebDev Arena Elo、没有任何百分数成绩的模型：它们能排名，但读不出「解决了几成任务」，前端别把 Elo 塞进百分数的分位池。",
     "byAttribution": {
-      "third-party": 1069,
-      "vendor-self-reported": 276
+      "third-party": 1072,
+      "vendor-self-reported": 288
     },
     "byLeague": {
       "aider_polyglot": 60,
@@ -12,18 +12,18 @@
       "algotune": 27,
       "claw_eval": 6,
       "cursorbench": 13,
-      "deepswe": 90,
+      "deepswe": 93,
       "frontier_code": 52,
-      "frontier_swe": 6,
+      "frontier_swe": 7,
       "gso": 44,
-      "livebench_agentic_coding": 113,
-      "livebench_coding": 132,
+      "livebench_agentic_coding": 114,
+      "livebench_coding": 133,
       "livecodebench": 8,
       "livecodebench_pro": 2,
       "livecodebench_v6": 3,
-      "mirrorcode": 53,
+      "mirrorcode": 54,
       "mle_bench": 2,
-      "nl2repo": 16,
+      "nl2repo": 17,
       "program_bench": 3,
       "swe_atlas_codebase_qna": 14,
       "swe_atlas_refactoring": 11,
@@ -31,10 +31,10 @@
       "swe_bench_multilingual": 16,
       "swe_bench_multimodal": 1,
       "swe_bench_pro": 83,
-      "swe_bench_vendor": 45,
+      "swe_bench_vendor": 47,
       "swe_bench_verified": 46,
-      "swe_marathon": 6,
-      "terminal_bench": 105,
+      "swe_marathon": 7,
+      "terminal_bench": 109,
       "terminal_bench_2_0": 68,
       "terminal_bench_2_1": 5,
       "webdev_arena_elo": 136
@@ -42,49 +42,52 @@
     "byUnit": {
       "elo": 136,
       "index": 196,
-      "pct": 1013
+      "pct": 1028
     },
     "flagship": {
-      "total": 41,
-      "withAnyCoding": 15,
-      "withPercentCoding": 14,
+      "total": 42,
+      "withAnyCoding": 13,
+      "withPercentCoding": 12,
       "without": [
         "ai21/jamba-mini",
         "aisingapore/gemma-sea-lion-v4-27b-it",
-        "allenai/olmocr-2-7b",
-        "baidu/ernie-light-dt-1.0-intl",
+        "allenai/molmo3-4b",
+        "anthropic/claude-opus-5-6",
+        "baidu/unlimited-svg",
         "bytedance-seed/seed-2.1-pro",
         "cohere/command-a-plus",
         "deepreinforce/ornith-1.5-122b",
-        "deepseek/deepseek-v4.1-flash-1017-ultrafast",
+        "deepseek/deepseek-v4.1-flash-1214-ultrafast",
         "ibm/granite-4.2-8b",
         "inception/mercury-3",
         "inclusionai/ring-2.6-1t",
         "liquid/lfm3-1.7b",
         "meta/muse-wonder",
         "minimax/minimax-m4-highspeed",
+        "mistral/mistral-5-flash",
         "morph/morph-v3-large",
         "nousresearch/hermes-2-pro-llama-3-8b",
+        "openai/gpt-6.2-cyber",
         "perplexity/sonar-pro-search",
         "sarvam/sarvam-105b",
         "sdaia/allam-2-7b",
+        "stepfun/stepaudio-3-chat",
         "swiss-ai/apertus-v1.5-8b",
         "tencent/hy-mt2-plus",
         "thinkingmachines/inkling-2-mini-base",
         "trendyol/asure-12b",
         "upstage/solar-pro-4-contributor",
-        "xiaomi/mimo-v2.6-pro-ultraspeed",
-        "zhipuai/glm-5.3-prime"
+        "xiaomi/mimo-v2.6-pro-mopd"
       ]
     },
-    "liveModels": 784,
+    "liveModels": 811,
     "modelsOnlyElo": 31,
-    "modelsWithAny": 299
+    "modelsWithAny": 305
   },
   "codingLeaguesBlocked": {
     "_note": "通过了合规过滤、但因为口径不是「写代码 / 软件工程」而没有进入 coding[] 的榜单，以及因为血缘指向 Artificial Analysis / LMArena 而被拦掉的条数。逐条理由写在 scripts/sync/sources/models-dev.ts 的 CODING_LEAGUES 与 sources/epoch.ts 的 CODING_BENCHMARKS 上方。",
-    "entriesBlockedByCompliance": 195,
-    "entriesSkippedOffTopic": 897,
+    "entriesBlockedByCompliance": 202,
+    "entriesSkippedOffTopic": 950,
     "epochFilesBlocked": [
       {
         "file": "scicode_external.csv",
@@ -110,231 +113,231 @@
   },
   "counts": {
     "epochParamStrippedMatches": 4,
-    "fromModelsDev": 708,
-    "models": 843,
-    "pendingDiscoveries": 82,
-    "promotedDiscoveries": 76,
+    "fromModelsDev": 734,
+    "models": 866,
+    "pendingDiscoveries": 85,
+    "promotedDiscoveries": 77,
     "quickPromotedDiscoveries": 19,
     "releaseDateOutliersDropped": 14,
     "resurrected": 0,
-    "retiredThisRun": 59,
-    "retiredTotal": 59,
-    "vendors": 102
+    "retiredThisRun": 55,
+    "retiredTotal": 55,
+    "vendors": 106
   },
   "coverage": {
     "benchmarks.aime": {
       "filled": 231,
-      "pct": 27.4,
-      "total": 843
+      "pct": 26.7,
+      "total": 866
     },
     "benchmarks.arc_agi_2": {
       "filled": 132,
-      "pct": 15.7,
-      "total": 843
+      "pct": 15.2,
+      "total": 866
     },
     "benchmarks.eci": {
-      "filled": 233,
-      "pct": 27.6,
-      "total": 843
+      "filled": 238,
+      "pct": 27.5,
+      "total": 866
     },
     "benchmarks.fiction_live": {
       "filled": 46,
-      "pct": 5.5,
-      "total": 843
+      "pct": 5.3,
+      "total": 866
     },
     "benchmarks.gpqa_diamond": {
-      "filled": 233,
-      "pct": 27.6,
-      "total": 843
+      "filled": 231,
+      "pct": 26.7,
+      "total": 866
     },
     "benchmarks.swe_bench_pro": {
       "filled": 83,
-      "pct": 9.8,
-      "total": 843
+      "pct": 9.6,
+      "total": 866
     },
     "benchmarks.swe_bench_vendor": {
-      "filled": 45,
-      "pct": 5.3,
-      "total": 843
+      "filled": 47,
+      "pct": 5.4,
+      "total": 866
     },
     "benchmarks.swe_bench_verified": {
       "filled": 48,
-      "pct": 5.7,
-      "total": 843
+      "pct": 5.5,
+      "total": 866
     },
     "benchmarks.webdev_arena_elo": {
       "filled": 138,
-      "pct": 16.4,
-      "total": 843
+      "pct": 15.9,
+      "total": 866
     },
     "benchmarks.任一编程信号": {
-      "filled": 135,
-      "pct": 16,
-      "total": 843
+      "filled": 137,
+      "pct": 15.8,
+      "total": 866
     },
     "benchmarks.任一编程信号(含 WebDev Arena)": {
-      "filled": 194,
-      "pct": 23,
-      "total": 843
+      "filled": 196,
+      "pct": 22.6,
+      "total": 866
     },
     "capabilities.promptCaching": {
-      "filled": 684,
+      "filled": 702,
       "pct": 81.1,
-      "total": 843
+      "total": 866
     },
     "capabilities.reasoning": {
-      "filled": 718,
-      "pct": 85.2,
-      "total": 843
+      "filled": 744,
+      "pct": 85.9,
+      "total": 866
     },
     "capabilities.structuredOutput": {
       "filled": 1,
       "pct": 0.1,
-      "total": 843
+      "total": 866
     },
     "capabilities.toolCall": {
-      "filled": 718,
-      "pct": 85.2,
-      "total": 843
+      "filled": 744,
+      "pct": 85.9,
+      "total": 866
     },
     "coding.两条以上赛制": {
-      "filled": 254,
-      "pct": 30.1,
-      "total": 843
+      "filled": 259,
+      "pct": 29.9,
+      "total": 866
     },
     "coding.任一百分数成绩": {
-      "filled": 274,
-      "pct": 32.5,
-      "total": 843
+      "filled": 280,
+      "pct": 32.3,
+      "total": 866
     },
     "coding.任一编程成绩": {
-      "filled": 306,
-      "pct": 36.3,
-      "total": 843
+      "filled": 312,
+      "pct": 36,
+      "total": 866
     },
     "coding.有第三方复核成绩": {
-      "filled": 271,
-      "pct": 32.1,
-      "total": 843
+      "filled": 272,
+      "pct": 31.4,
+      "total": 866
     },
     "contextWindow": {
-      "filled": 831,
+      "filled": 854,
       "pct": 98.6,
-      "total": 843
+      "total": 866
     },
     "id": {
-      "filled": 843,
+      "filled": 866,
       "pct": 100,
-      "total": 843
+      "total": 866
     },
     "knowledgeCutoff": {
-      "filled": 312,
-      "pct": 37,
-      "total": 843
+      "filled": 321,
+      "pct": 37.1,
+      "total": 866
     },
     "license": {
-      "filled": 308,
-      "pct": 36.5,
-      "total": 843
+      "filled": 339,
+      "pct": 39.1,
+      "total": 866
     },
     "maxOutput": {
-      "filled": 801,
-      "pct": 95,
-      "total": 843
+      "filled": 821,
+      "pct": 94.8,
+      "total": 866
     },
     "modalities.input": {
-      "filled": 843,
+      "filled": 866,
       "pct": 100,
-      "total": 843
+      "total": 866
     },
     "modalities.output": {
-      "filled": 843,
+      "filled": 866,
       "pct": 100,
-      "total": 843
+      "total": 866
     },
     "name": {
-      "filled": 843,
+      "filled": 866,
       "pct": 100,
-      "total": 843
+      "total": 866
     },
     "openWeights": {
-      "filled": 718,
-      "pct": 85.2,
-      "total": 843
+      "filled": 744,
+      "pct": 85.9,
+      "total": 866
     },
     "params.activeB": {
-      "filled": 46,
-      "pct": 5.5,
-      "total": 843
+      "filled": 45,
+      "pct": 5.2,
+      "total": 866
     },
     "params.confidence!=unknown": {
-      "filled": 784,
+      "filled": 805,
       "pct": 93,
-      "total": 843
+      "total": 866
     },
     "params.sizeTier": {
-      "filled": 392,
+      "filled": 403,
       "pct": 46.5,
-      "total": 843
+      "total": 866
     },
     "params.totalB": {
-      "filled": 392,
-      "pct": 46.5,
-      "total": 843
+      "filled": 402,
+      "pct": 46.4,
+      "total": 866
     },
     "pricing.cachedInputPerMTok": {
-      "filled": 507,
-      "pct": 60.1,
-      "total": 843
+      "filled": 526,
+      "pct": 60.7,
+      "total": 866
     },
     "pricing.inputPerMTok": {
-      "filled": 683,
-      "pct": 81,
-      "total": 843
+      "filled": 701,
+      "pct": 80.9,
+      "total": 866
     },
     "pricing.outputPerMTok": {
-      "filled": 673,
+      "filled": 691,
       "pct": 79.8,
-      "total": 843
+      "total": 866
     },
     "releaseDate": {
-      "filled": 843,
+      "filled": 866,
       "pct": 100,
-      "total": 843
+      "total": 866
     },
     "releaseDatePrecision.day": {
-      "filled": 840,
-      "pct": 99.6,
-      "total": 843
+      "filled": 862,
+      "pct": 99.5,
+      "total": 866
     },
     "scores.三条以上榜单": {
-      "filled": 328,
-      "pct": 38.9,
-      "total": 843
+      "filled": 331,
+      "pct": 38.2,
+      "total": 866
     },
     "scores.任一成绩": {
-      "filled": 426,
-      "pct": 50.5,
-      "total": 843
+      "filled": 434,
+      "pct": 50.1,
+      "total": 866
     },
     "trainingComputeFlop": {
-      "filled": 102,
-      "pct": 12.1,
-      "total": 843
+      "filled": 100,
+      "pct": 11.5,
+      "total": 866
     },
     "vendorId": {
-      "filled": 843,
+      "filled": 866,
       "pct": 100,
-      "total": 843
+      "total": 866
     }
   },
   "epochBenchmarkRows": {
     "_note": "有分数的 CSV 行数，仅用于确认解析器读到了东西。**不是模型数，不要当覆盖率分母用**，见 epochMatch。",
-    "aime": 325,
-    "arc_agi_2": 315,
-    "eci": 247,
+    "aime": 332,
+    "arc_agi_2": 316,
+    "eci": 263,
     "fiction_live": 40,
-    "gpqa_diamond": 345,
+    "gpqa_diamond": 350,
     "swe_bench_verified": 35,
     "webdev_arena_elo": 128
   },
@@ -347,7 +350,7 @@
     "deepswe": 69,
     "frontier_code": 42,
     "gso": 36,
-    "mirrorcode": 54,
+    "mirrorcode": 58,
     "terminal_bench_2_0": 197
   },
   "epochFilesSkipped": {
@@ -415,9 +418,9 @@
         "landed": 231,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 335,
+        "rows": 342,
         "scoreColumn": "mean_score",
-        "scored": 325,
+        "scored": 332,
         "selfRun": true,
         "supersededBy": null,
         "unit": "pct",
@@ -475,9 +478,9 @@
         "landed": 131,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 345,
+        "rows": 346,
         "scoreColumn": "Score",
-        "scored": 336,
+        "scored": 337,
         "selfRun": false,
         "supersededBy": null,
         "unit": "pct",
@@ -490,9 +493,9 @@
         "landed": 132,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 321,
+        "rows": 322,
         "scoreColumn": "Score",
-        "scored": 315,
+        "scored": 316,
         "selfRun": false,
         "supersededBy": null,
         "unit": "pct",
@@ -502,7 +505,7 @@
         "curated": false,
         "file": "arc_ai2_external.csv",
         "inEci": true,
-        "landed": 17,
+        "landed": 16,
         "multiplier": 100,
         "outOfRange": 0,
         "rows": 145,
@@ -517,7 +520,7 @@
         "curated": false,
         "file": "balrog_external.csv",
         "inEci": true,
-        "landed": 51,
+        "landed": 49,
         "multiplier": 100,
         "outOfRange": 0,
         "rows": 41,
@@ -532,7 +535,7 @@
         "curated": false,
         "file": "bbh_external.csv",
         "inEci": true,
-        "landed": 16,
+        "landed": 15,
         "multiplier": 100,
         "outOfRange": 0,
         "rows": 92,
@@ -592,12 +595,12 @@
         "curated": false,
         "file": "chess_puzzles.csv",
         "inEci": true,
-        "landed": 126,
+        "landed": 128,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 183,
+        "rows": 189,
         "scoreColumn": "Best score (across scorers)",
-        "scored": 183,
+        "scored": 189,
         "selfRun": true,
         "supersededBy": null,
         "unit": "pct",
@@ -667,12 +670,12 @@
         "curated": false,
         "file": "critpt_v2_external.csv",
         "inEci": true,
-        "landed": 77,
+        "landed": 79,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 145,
+        "rows": 147,
         "scoreColumn": "Accuracy",
-        "scored": 142,
+        "scored": 144,
         "selfRun": false,
         "supersededBy": null,
         "unit": "pct",
@@ -727,7 +730,7 @@
         "curated": true,
         "file": "deepswe_external.csv",
         "inEci": false,
-        "landed": 90,
+        "landed": 93,
         "multiplier": 100,
         "outOfRange": 0,
         "rows": 69,
@@ -742,7 +745,7 @@
         "curated": false,
         "file": "dtbench_external.csv",
         "inEci": true,
-        "landed": 231,
+        "landed": 229,
         "multiplier": 100,
         "outOfRange": 0,
         "rows": 258,
@@ -760,9 +763,9 @@
         "landed": 43,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 40,
+        "rows": 42,
         "scoreColumn": "Best score (across scorers)",
-        "scored": 40,
+        "scored": 42,
         "selfRun": true,
         "supersededBy": null,
         "unit": "pct",
@@ -772,12 +775,12 @@
         "curated": true,
         "file": "epoch_capabilities_index/eci_scores.csv",
         "inEci": false,
-        "landed": 233,
+        "landed": 238,
         "multiplier": 1,
         "outOfRange": 0,
-        "rows": 272,
+        "rows": 289,
         "scoreColumn": "eci",
-        "scored": 247,
+        "scored": 263,
         "selfRun": true,
         "supersededBy": null,
         "unit": "index",
@@ -847,7 +850,7 @@
         "curated": false,
         "file": "frontierswe_external.csv",
         "inEci": true,
-        "landed": 30,
+        "landed": 31,
         "multiplier": 100,
         "outOfRange": 0,
         "rows": 27,
@@ -880,9 +883,9 @@
         "landed": 22,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 22,
+        "rows": 23,
         "scoreColumn": "Best score (across scorers)",
-        "scored": 22,
+        "scored": 23,
         "selfRun": true,
         "supersededBy": null,
         "unit": "pct",
@@ -910,9 +913,9 @@
         "landed": 99,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 96,
+        "rows": 100,
         "scoreColumn": "Best score (across scorers)",
-        "scored": 96,
+        "scored": 100,
         "selfRun": true,
         "supersededBy": null,
         "unit": "pct",
@@ -925,9 +928,9 @@
         "landed": 127,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 140,
+        "rows": 145,
         "scoreColumn": "Best score (across scorers)",
-        "scored": 140,
+        "scored": 145,
         "selfRun": true,
         "supersededBy": null,
         "unit": "pct",
@@ -937,12 +940,12 @@
         "curated": false,
         "file": "furniture_assembly.csv",
         "inEci": true,
-        "landed": 56,
+        "landed": 58,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 53,
+        "rows": 57,
         "scoreColumn": "Best score (across scorers)",
-        "scored": 53,
+        "scored": 57,
         "selfRun": true,
         "supersededBy": null,
         "unit": "pct",
@@ -997,12 +1000,12 @@
         "curated": true,
         "file": "gpqa_diamond.csv",
         "inEci": true,
-        "landed": 233,
+        "landed": 231,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 357,
+        "rows": 362,
         "scoreColumn": "mean_score",
-        "scored": 345,
+        "scored": 350,
         "selfRun": true,
         "supersededBy": null,
         "unit": "pct",
@@ -1042,7 +1045,7 @@
         "curated": false,
         "file": "hella_swag_external.csv",
         "inEci": true,
-        "landed": 15,
+        "landed": 14,
         "multiplier": 100,
         "outOfRange": 0,
         "rows": 135,
@@ -1087,7 +1090,7 @@
         "curated": false,
         "file": "lmca_external.csv",
         "inEci": true,
-        "landed": 215,
+        "landed": 213,
         "multiplier": 1,
         "outOfRange": 0,
         "rows": 220,
@@ -1102,7 +1105,7 @@
         "curated": false,
         "file": "math_level_5.csv",
         "inEci": true,
-        "landed": 96,
+        "landed": 95,
         "multiplier": 100,
         "outOfRange": 0,
         "rows": 108,
@@ -1132,7 +1135,7 @@
         "curated": false,
         "file": "metr_time_horizons_external.csv",
         "inEci": true,
-        "landed": 55,
+        "landed": 54,
         "multiplier": 1,
         "outOfRange": 0,
         "rows": 49,
@@ -1162,12 +1165,12 @@
         "curated": true,
         "file": "mirrorcode.csv",
         "inEci": true,
-        "landed": 53,
+        "landed": 54,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 54,
+        "rows": 58,
         "scoreColumn": "mean_score",
-        "scored": 54,
+        "scored": 58,
         "selfRun": true,
         "supersededBy": null,
         "unit": "pct",
@@ -1177,7 +1180,7 @@
         "curated": false,
         "file": "mmlu_external.csv",
         "inEci": true,
-        "landed": 50,
+        "landed": 48,
         "multiplier": 100,
         "outOfRange": 0,
         "rows": 249,
@@ -1192,12 +1195,12 @@
         "curated": false,
         "file": "mystery_game_puzzles.csv",
         "inEci": true,
-        "landed": 119,
+        "landed": 121,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 163,
+        "rows": 171,
         "scoreColumn": "Best score (across scorers)",
-        "scored": 161,
+        "scored": 169,
         "selfRun": true,
         "supersededBy": null,
         "unit": "pct",
@@ -1252,7 +1255,7 @@
         "curated": false,
         "file": "piqa_external.csv",
         "inEci": true,
-        "landed": 17,
+        "landed": 16,
         "multiplier": 100,
         "outOfRange": 0,
         "rows": 140,
@@ -1277,6 +1280,21 @@
         "supersededBy": null,
         "unit": "pct",
         "upstreamName": "PostTrainBench"
+      },
+      "precision_chess": {
+        "curated": false,
+        "file": "precision_chess.csv",
+        "inEci": false,
+        "landed": 35,
+        "multiplier": 100,
+        "outOfRange": 0,
+        "rows": 30,
+        "scoreColumn": "Best score (across scorers)",
+        "scored": 30,
+        "selfRun": true,
+        "supersededBy": null,
+        "unit": "pct",
+        "upstreamName": "Precision Chess"
       },
       "proofbench": {
         "curated": false,
@@ -1342,12 +1360,12 @@
         "curated": false,
         "file": "simpleqa_verified.csv",
         "inEci": true,
-        "landed": 124,
+        "landed": 126,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 119,
+        "rows": 126,
         "scoreColumn": "Best score (across scorers)",
-        "scored": 117,
+        "scored": 124,
         "selfRun": true,
         "supersededBy": null,
         "unit": "pct",
@@ -1375,9 +1393,9 @@
         "landed": 18,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 19,
+        "rows": 20,
         "scoreColumn": "Best score (across scorers)",
-        "scored": 19,
+        "scored": 20,
         "selfRun": true,
         "supersededBy": null,
         "unit": "pct",
@@ -1390,9 +1408,9 @@
         "landed": 18,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 19,
+        "rows": 20,
         "scoreColumn": "Best score (across scorers)",
-        "scored": 19,
+        "scored": 20,
         "selfRun": true,
         "supersededBy": null,
         "unit": "pct",
@@ -1405,9 +1423,9 @@
         "landed": 18,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 19,
+        "rows": 20,
         "scoreColumn": "Best score (across scorers)",
-        "scored": 19,
+        "scored": 20,
         "selfRun": true,
         "supersededBy": null,
         "unit": "pct",
@@ -1477,7 +1495,7 @@
         "curated": false,
         "file": "the_agent_company_external.csv",
         "inEci": true,
-        "landed": 25,
+        "landed": 24,
         "multiplier": 100,
         "outOfRange": 0,
         "rows": 16,
@@ -1492,7 +1510,7 @@
         "curated": false,
         "file": "trivia_qa_external.csv",
         "inEci": true,
-        "landed": 17,
+        "landed": 16,
         "multiplier": 100,
         "outOfRange": 0,
         "rows": 115,
@@ -1567,7 +1585,7 @@
         "curated": false,
         "file": "weirdml_external.csv",
         "inEci": true,
-        "landed": 152,
+        "landed": 151,
         "multiplier": 100,
         "outOfRange": 0,
         "rows": 171,
@@ -1597,7 +1615,7 @@
         "curated": false,
         "file": "wino_grande_external.csv",
         "inEci": true,
-        "landed": 20,
+        "landed": 19,
         "multiplier": 100,
         "outOfRange": 0,
         "rows": 145,
@@ -1619,13 +1637,13 @@
       "arena_video_edit": 3,
       "claw_eval": 6,
       "lech_mazur_writing": 6,
-      "livebench_agentic_coding": 114,
-      "livebench_coding": 134,
+      "livebench_agentic_coding": 115,
+      "livebench_coding": 135,
       "livecodebench": 8,
       "livecodebench_pro": 2,
       "livecodebench_v6": 3,
       "mle_bench": 2,
-      "nl2repo": 16,
+      "nl2repo": 17,
       "program_bench": 3,
       "swe_atlas_codebase_qna": 14,
       "swe_atlas_refactoring": 11,
@@ -1633,9 +1651,9 @@
       "swe_bench_multilingual": 16,
       "swe_bench_multimodal": 1,
       "swe_bench_pro": 83,
-      "swe_bench_vendor": 45,
-      "swe_marathon": 6,
-      "terminal_bench": 105,
+      "swe_bench_vendor": 47,
+      "swe_marathon": 7,
+      "terminal_bench": 109,
       "terminal_bench_2_1": 5
     }
   },
@@ -1644,21 +1662,21 @@
     "byBenchmark": {
       "aime": {
         "landedModels": 231,
-        "matchedModels": 174,
-        "upstreamModels": 225,
-        "upstreamRows": 325
+        "matchedModels": 176,
+        "upstreamModels": 232,
+        "upstreamRows": 332
       },
       "arc_agi_2": {
         "landedModels": 132,
         "matchedModels": 94,
-        "upstreamModels": 101,
-        "upstreamRows": 315
+        "upstreamModels": 102,
+        "upstreamRows": 316
       },
       "eci": {
-        "landedModels": 233,
-        "matchedModels": 161,
-        "upstreamModels": 229,
-        "upstreamRows": 247
+        "landedModels": 238,
+        "matchedModels": 167,
+        "upstreamModels": 244,
+        "upstreamRows": 263
       },
       "fiction_live": {
         "landedModels": 46,
@@ -1667,10 +1685,10 @@
         "upstreamRows": 40
       },
       "gpqa_diamond": {
-        "landedModels": 233,
+        "landedModels": 231,
         "matchedModels": 180,
-        "upstreamModels": 246,
-        "upstreamRows": 345
+        "upstreamModels": 251,
+        "upstreamRows": 350
       },
       "swe_bench_verified": {
         "landedModels": 48,
@@ -1688,9 +1706,9 @@
     "matchTiers": {
       "loose": 34,
       "param-stripped": 4,
-      "strict": 240
+      "strict": 245
     },
-    "matchedEntities": 305,
+    "matchedEntities": 311,
     "unmatchedSamples": [
       {
         "benchmarks": [
@@ -1717,6 +1735,16 @@
       {
         "benchmarks": [
           "aime",
+          "eci",
+          "gpqa_diamond"
+        ],
+        "key": "anthropic|claude21",
+        "label": "Claude 2.1",
+        "organization": "Anthropic"
+      },
+      {
+        "benchmarks": [
+          "aime",
           "fiction_live",
           "gpqa_diamond"
         ],
@@ -1732,6 +1760,16 @@
         ],
         "key": "openai|gpt45preview20250227",
         "label": "gpt-4.5-preview-2025-02-27",
+        "organization": "OpenAI"
+      },
+      {
+        "benchmarks": [
+          "aime",
+          "eci",
+          "gpqa_diamond"
+        ],
+        "key": "openai|gptada",
+        "label": "GPT-Ada",
         "organization": "OpenAI"
       },
       {
@@ -1834,15 +1872,6 @@
           "aime",
           "gpqa_diamond"
         ],
-        "key": "anthropic|claude21",
-        "label": "claude-2.1",
-        "organization": "Anthropic"
-      },
-      {
-        "benchmarks": [
-          "aime",
-          "gpqa_diamond"
-        ],
         "key": "anthropic|claude35sonnet20240620",
         "label": "claude-3-5-sonnet-20240620",
         "organization": "Anthropic"
@@ -1918,73 +1947,64 @@
         "key": "deepseek|deepseekllm67bchat",
         "label": "deepseek-llm-67b-chat",
         "organization": "DeepSeek"
-      },
-      {
-        "benchmarks": [
-          "aime",
-          "gpqa_diamond"
-        ],
-        "key": "deepseek|deepseekr1distillqwen14b",
-        "label": "DeepSeek-R1-Distill-Qwen-14B",
-        "organization": "DeepSeek"
       }
     ],
-    "upstreamEntities": 445
+    "upstreamEntities": 464
   },
   "failures": [],
   "fallbackCoverage": {
     "_note": "models.dev 缺项时的兜底源贡献（存活模型口径）。before 是只认 models.dev 时的覆盖数，after 是兜底之后。仲裁顺序：定价 models.dev → LiteLLM → OpenRouter → Vercel；上下文 / 最大输出 / 模态 models.dev → OpenRouter → Vercel → LiteLLM。LiteLLM 只在第一方 provider 有条目、或所有托管商条目一致时才采信；图像/语音按张按分钟的价一律不折算。OpenRouter 的 benchmarks.* 已整段剔除，兜底只读 pricing / context_length / architecture。",
     "after": {
-      "contextWindow": 772,
-      "maxOutput": 743,
-      "modalities": 784,
-      "pricing.inputPerMTok": 639,
-      "pricing.outputPerMTok": 630
+      "contextWindow": 799,
+      "maxOutput": 767,
+      "modalities": 811,
+      "pricing.inputPerMTok": 661,
+      "pricing.outputPerMTok": 652
     },
     "before": {
-      "contextWindow": 693,
-      "maxOutput": 662,
-      "modalities": 708,
-      "pricing.inputPerMTok": 516,
-      "pricing.outputPerMTok": 509
+      "contextWindow": 718,
+      "maxOutput": 684,
+      "modalities": 734,
+      "pricing.inputPerMTok": 538,
+      "pricing.outputPerMTok": 531
     },
     "bySource": {
       "contextWindow": {
-        "litellm": 3,
+        "litellm": 4,
         "openrouter": 43,
-        "vercel-gateway": 33
+        "vercel-gateway": 34
       },
       "maxOutput": {
-        "litellm": 5,
+        "litellm": 6,
         "openrouter": 43,
-        "vercel-gateway": 33
+        "vercel-gateway": 34
       },
       "modalities": {
         "openrouter": 43,
-        "vercel-gateway": 33
+        "vercel-gateway": 34
       },
       "pricing.cachedInputPerMTok": {
-        "litellm": 57,
-        "openrouter": 26,
-        "vercel-gateway": 13
+        "litellm": 59,
+        "openrouter": 28,
+        "vercel-gateway": 14
       },
       "pricing.inputPerMTok": {
-        "litellm": 81,
+        "litellm": 80,
         "openrouter": 30,
-        "vercel-gateway": 12
+        "vercel-gateway": 13
       },
       "pricing.outputPerMTok": {
-        "litellm": 79,
+        "litellm": 78,
         "openrouter": 30,
-        "vercel-gateway": 12
+        "vercel-gateway": 13
       }
     },
-    "liveModels": 784
+    "liveModels": 811
   },
-  "generatedAt": "2026-12-18T07:11:24.114Z",
+  "generatedAt": "2026-12-22T06:16:48.981Z",
   "livebench": {
     "_note": "LiveBench 官方榜（Apache-2.0，本轮调研里许可证最干净的一份）。release 清单优先从上游仓库的 LIVE_BENCH_RELEASES 常量解析，解析失败才用内置兜底清单——写死清单意味着新 release 不会被自动发现，与「发布后无人维护」的承诺相悖。releasesSkipped 里是题目集换代之前的 release，跨那个断点分数不可比（中位差 27.6 分）。",
-    "matchedModels": 132,
+    "matchedModels": 133,
     "releaseSource": "LIVE_BENCH_RELEASES",
     "releasesSkipped": [
       "2024-06-24",
@@ -2042,10 +2062,10 @@
   "quickPromoted": {
     "_note": "走「注册厂商单源快速晋升」进入快照的模型：厂商在 src/data/vendor-registry.ts 里登记过，且被 openrouter 或 vercel-gateway 任一源收录（litellm 单源不算）。目的是大厂新模型上线当天就能进站，不必等第二个网关跟上。",
     "models": [
-      "baidu/ernie-5.5-flash-preview",
       "baidu/ernie-light-dt-1.0-intl",
       "cohere/command-a-plus",
       "deepseek/deepseek-v4.1-flash-1017-ultrafast",
+      "deepseek/deepseek-v4.1-flash-1214-ultrafast",
       "nvidia/switchyard",
       "openai/gpt-6-astra-pro",
       "openai/gpt-6-luna-pro",
@@ -2063,22 +2083,38 @@
       "zhipuai/glm-5.3-prime"
     ]
   },
-  "releaseDateConflicts": [],
+  "releaseDateConflicts": [
+    {
+      "from": "2026-12-15",
+      "id": "bytedance-seed/seed-2.2-turbo",
+      "to": "2026-12-16"
+    },
+    {
+      "from": "2026-08-13",
+      "id": "google/gemini-flash-latest",
+      "to": "2026-09-02"
+    },
+    {
+      "from": "2025-07-25",
+      "id": "zhipuai/glm-4.5",
+      "to": "2025-07-28"
+    }
+  ],
   "sources": {
     "derived": {
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "note": "ZIP 94 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 82 个；训练算力 359 行；去重后 445 个模型实体；合规拦截 1 个文件",
+      "note": "ZIP 95 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 83 个；训练算力 362 行；去重后 464 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "note": "请求 374 个开源模型，成功 373，失败 1",
+      "note": "请求 388 个开源模型，成功 387，失败 1",
       "ok": true
     },
     "litellm": {
-      "note": "7613 条（对话类 5212 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "note": "7678 条（对话类 5251 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
@@ -2090,11 +2126,11 @@
       "ok": true
     },
     "models.dev": {
-      "note": "models.json 708 条；api.json 330 provider / 10248 条；benchmarks[] 1735 条，已拦截 AA 血缘 195 条，非编程口径跳过 897 条",
+      "note": "models.json 734 条；api.json 330 provider / 10734 条；benchmarks[] 1807 条，已拦截 AA 血缘 202 条，非编程口径跳过 950 条",
       "ok": true
     },
     "openrouter": {
-      "note": "472 条；已剔除 artificial_analysis 233 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "note": "488 条；已剔除 artificial_analysis 230 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -2102,15 +2138,15 @@
       "ok": true
     },
     "vercel-gateway": {
-      "note": "549 条（language 327 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "note": "566 条（language 330 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
   "trainingCompute": {
     "_note": "ModelRecord.trainingComputeFlop 的落地情况，来源 Epoch model_metadata.csv。闭源模型从不公布参数量，训练算力是唯一有第三方估算的「体型」代理，closedFlagships 数的是 openai / anthropic / google / xai 里有 ECI 的模型。without 如实列出没拿到的闭源旗舰——多数是 Epoch 也没估算，不是匹配问题。",
     "closedFlagships": {
-      "total": 109,
-      "withFlop": 10,
+      "total": 110,
+      "withFlop": 11,
       "without": [
         "anthropic/claude-3-5-haiku-20241022",
         "anthropic/claude-3-haiku-20240307",
@@ -2213,10 +2249,12 @@
         "xai/grok-4.7"
       ]
     },
-    "liveModels": 784,
-    "upstreamRows": 359,
+    "liveModels": 811,
+    "upstreamRows": 362,
     "withFlop": 97
   },
   "vendorRegistrySource": "src/data/vendor-registry.ts",
-  "warnings": []
+  "warnings": [
+    "3 个已存在模型的发布日期发生变化，已记入 data/sync-report.json 待审"
+  ]
 }

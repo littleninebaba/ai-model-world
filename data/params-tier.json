@@ -1,6 +1,6 @@
 {
   "_note": "闭源模型的「体型」代理指标：输出价格档位 × 厂商命名档位合成的 1–5 档规模。这份档位已经并进 data/models.json 的 params.sizeTier / params.sizeTierBasis，本文件只作为独立索引保留，方便离线核对。",
-  "generatedAt": "2026-12-18T07:11:24.114Z",
+  "generatedAt": "2026-12-22T06:16:48.981Z",
   "tiers": {
     "aion-labs/aion-2.0": {
       "basis": "price",
@@ -13,6 +13,10 @@
     "aion-labs/aion-3.0-mini": {
       "basis": "price+naming",
       "tier": 2
+    },
+    "alibaba/qwen-audio-3.1-understanding": {
+      "basis": "price",
+      "tier": 1
     },
     "alibaba/qwen-flash": {
       "basis": "price+naming",
@@ -250,7 +254,7 @@
       "basis": "price",
       "tier": 5
     },
-    "anthropic/claude-mythos-5.2": {
+    "anthropic/claude-mythos-5-2": {
       "basis": "price",
       "tier": 4
     },
@@ -302,6 +306,10 @@
       "basis": "price+naming",
       "tier": 5
     },
+    "anthropic/claude-opus-5-6": {
+      "basis": "price+naming",
+      "tier": 5
+    },
     "anthropic/claude-opus-5.5-fast": {
       "basis": "price+naming",
       "tier": 4
@@ -330,17 +338,21 @@
       "basis": "price",
       "tier": 3
     },
+    "anthropic/claude-sonnet-5-6": {
+      "basis": "price",
+      "tier": 3
+    },
     "baidu/cobuddy": {
       "basis": "price",
-      "tier": 2
-    },
-    "baidu/ernie-5.5-flash-preview": {
-      "basis": "price+naming",
       "tier": 2
     },
     "baidu/ernie-light-dt-1.0-intl": {
       "basis": "price",
       "tier": 2
+    },
+    "bytedance-seed/coze-2.2-turbo": {
+      "basis": "naming",
+      "tier": 1
     },
     "bytedance-seed/seed-1-6-flash": {
       "basis": "naming",
@@ -399,6 +411,10 @@
       "tier": 2
     },
     "deepseek/deepseek-v4.1-flash-1214-fast": {
+      "basis": "price+naming",
+      "tier": 2
+    },
+    "deepseek/deepseek-v4.1-flash-1214-ultrafast": {
       "basis": "price+naming",
       "tier": 2
     },
@@ -586,6 +602,10 @@
       "basis": "price+naming",
       "tier": 2
     },
+    "google/gemini-helium": {
+      "basis": "price",
+      "tier": 3
+    },
     "google/gemini-nano-banana-2.1": {
       "basis": "price+naming",
       "tier": 2
@@ -661,6 +681,10 @@
     "meituan/longcat-2.5-preview": {
       "basis": "price",
       "tier": 2
+    },
+    "meituan/longcat-2.6-flash-preview": {
+      "basis": "naming",
+      "tier": 1
     },
     "meragpt/restyler-1": {
       "basis": "price",
@@ -785,6 +809,10 @@
     "moonshotai/kimi-k3-fast": {
       "basis": "price+naming",
       "tier": 3
+    },
+    "moonshotai/kimi-k3.2-flash": {
+      "basis": "naming",
+      "tier": 1
     },
     "morph/morph-v3-fast": {
       "basis": "price+naming",
@@ -1066,6 +1094,10 @@
       "basis": "price+naming",
       "tier": 5
     },
+    "openai/gpt-6.2-cyber": {
+      "basis": "price",
+      "tier": 5
+    },
     "openai/gpt-6.2-sol": {
       "basis": "price",
       "tier": 3
@@ -1246,11 +1278,23 @@
       "basis": "price",
       "tier": 2
     },
+    "stepfun/stepaudio-3-chat": {
+      "basis": "price",
+      "tier": 2
+    },
     "subquadratic/subq-savant-1.4": {
       "basis": "price",
       "tier": 1
     },
+    "subquadratic/subq-savant-1.5": {
+      "basis": "price",
+      "tier": 1
+    },
     "substrate-ai/orion-plus": {
+      "basis": "naming",
+      "tier": 5
+    },
+    "substrate-ai/orion-plus-27.1": {
       "basis": "price+naming",
       "tier": 3
     },
