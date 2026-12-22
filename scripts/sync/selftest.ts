@@ -17,6 +17,7 @@ import {
 import { parseLooseDate } from './lib/dates';
 import { perMTokAsIs, perTokenToPerMTok, sanitizePrice } from './lib/decimal';
 import {
+  alnum,
   canonicalizeId,
   hasParamToken,
   paramStrippedVariants,
@@ -28,7 +29,7 @@ import { stableStringify } from './lib/stable-json';
 import { normalizeLicense } from './merge/license';
 import { paramsFromSlug, resolveParams, synthesizeSizeTier } from './merge/params';
 import { arbitrateReleaseDate } from './merge/release-date';
-import { epochDateIsTrusted, shouldPromoteDiscovery, stripServiceTierSuffix } from './merge/build';
+import { epochDateIsTrusted, isStillLive, shouldPromoteDiscovery, stripServiceTierSuffix } from './merge/build';
 import {
   leagueIdFromFile,
   lookupEpochLeagueScores,
@@ -159,6 +160,20 @@ check(
   true,
 );
 check('无 Epoch 命中 → 不采信', epochDateIsTrusted({ tier: null, modelsDevHasReleaseDate: true }), false);
+
+// ── 退役判定：同款只是换写法时不得补幽灵（2026-12 同步失败根因）──────────
+const liveAlnumIds = new Set([alnum('anthropic/claude-mythos-5-2')]);
+check(
+  '同款换写法（点 vs 横线）视为仍存活',
+  isStillLive('anthropic/claude-mythos-5.2', new Set(), liveAlnumIds),
+  true,
+);
+check(
+  '不同模型仍判定为退役',
+  isStillLive('anthropic/claude-other', new Set(), liveAlnumIds),
+  false,
+);
+check('id 完全一致也算存活', isStillLive('a/b', new Set(['a/b']), new Set()), true);
 
 // 复原 1017 的候选池构造（与 merge/build.ts 同一路径）：宽松命中不得入池。
 const md1017 = { iso: '2026-10-17', precision: 'day' } as const;

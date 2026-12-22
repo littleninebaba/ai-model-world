@@ -250,6 +250,22 @@ export function epochDateIsTrusted(input: {
   return input.tier !== 'loose';
 }
 
+/**
+ * 退役判定的「同款」判据：上一版里的 id 在本版是否仍以某种等价写法存在。
+ *
+ * 上游会把同一个模型的写法在 `claude-mythos-5.2` 与 `claude-mythos-5-2` 之间来回切；
+ * 合并层（`mergeKey`）早就用 `alnum` 把「只差标点」的写法当同一个模型，但退役判定过去
+ * 只认 id 完全相等——于是旧写法被当成「已消失」，又补一条退役幽灵，两条 slug 相撞，
+ * validate 直接拒绝写入（2026-12 定时同步持续失败就是这个）。这里沿用同一套 `alnum` 口径。
+ */
+export function isStillLive(
+  prevId: string,
+  liveIds: ReadonlySet<string>,
+  liveAlnumIds: ReadonlySet<string>,
+): boolean {
+  return liveIds.has(prevId) || liveAlnumIds.has(alnum(prevId));
+}
+
 export async function buildSnapshot(input: BuildInput): Promise<BuildOutput> {
   const {
     runIso,
@@ -943,8 +959,13 @@ export async function buildSnapshot(input: BuildInput): Promise<BuildOutput> {
 
   // 上一轮存在、这一轮上游全都没有的模型：保留在快照里并标记退役（角色转幽灵态）
   let retiredThisRun = 0;
+  // 本版真正晋升的模型 id（精确 + 去标点两种口径），用来识别「只是换了写法」的上一版条目。
+  const promotedIds = new Set(promoted.map((c) => c.id));
+  const promotedAlnumIds = new Set(promoted.map((c) => alnum(c.id)));
   for (const prev of prevModels.values()) {
     if (candidates.has(prev.id)) continue;
+    // 只是写法不同（点 / 横线）时不能补退役幽灵，否则会和本版同名模型撞 slug。
+    if (isStillLive(prev.id, promotedIds, promotedAlnumIds)) continue;
     retiredThisRun += 1;
     models.push({
       ...prev,
