@@ -112,10 +112,10 @@
   },
   "counts": {
     "epochParamStrippedMatches": 4,
-    "fromModelsDev": 735,
+    "fromModelsDev": 736,
     "models": 868,
     "pendingDiscoveries": 86,
-    "promotedDiscoveries": 78,
+    "promotedDiscoveries": 77,
     "quickPromotedDiscoveries": 19,
     "releaseDateOutliersDropped": 14,
     "resurrected": 0,
@@ -185,8 +185,8 @@
       "total": 868
     },
     "capabilities.reasoning": {
-      "filled": 745,
-      "pct": 85.8,
+      "filled": 746,
+      "pct": 85.9,
       "total": 868
     },
     "capabilities.structuredOutput": {
@@ -195,8 +195,8 @@
       "total": 868
     },
     "capabilities.toolCall": {
-      "filled": 745,
-      "pct": 85.8,
+      "filled": 746,
+      "pct": 85.9,
       "total": 868
     },
     "coding.两条以上赛制": {
@@ -235,8 +235,8 @@
       "total": 868
     },
     "license": {
-      "filled": 362,
-      "pct": 41.7,
+      "filled": 363,
+      "pct": 41.8,
       "total": 868
     },
     "maxOutput": {
@@ -260,8 +260,8 @@
       "total": 868
     },
     "openWeights": {
-      "filled": 745,
-      "pct": 85.8,
+      "filled": 746,
+      "pct": 85.9,
       "total": 868
     },
     "params.activeB": {
@@ -275,13 +275,13 @@
       "total": 868
     },
     "params.sizeTier": {
-      "filled": 403,
-      "pct": 46.4,
+      "filled": 402,
+      "pct": 46.3,
       "total": 868
     },
     "params.totalB": {
-      "filled": 403,
-      "pct": 46.4,
+      "filled": 404,
+      "pct": 46.5,
       "total": 868
     },
     "pricing.cachedInputPerMTok": {
@@ -333,7 +333,7 @@
   "epochBenchmarkRows": {
     "_note": "有分数的 CSV 行数，仅用于确认解析器读到了东西。**不是模型数，不要当覆盖率分母用**，见 epochMatch。",
     "aime": 333,
-    "arc_agi_2": 326,
+    "arc_agi_2": 325,
     "eci": 266,
     "fiction_live": 40,
     "gpqa_diamond": 351,
@@ -348,7 +348,7 @@
     "cursorbench": 69,
     "deepswe": 69,
     "frontier_code": 42,
-    "gso": 34,
+    "gso": 33,
     "mirrorcode": 59,
     "terminal_bench_2_0": 178
   },
@@ -477,9 +477,9 @@
         "landed": 133,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 355,
+        "rows": 354,
         "scoreColumn": "Score",
-        "scored": 346,
+        "scored": 345,
         "selfRun": false,
         "supersededBy": null,
         "unit": "pct",
@@ -492,9 +492,9 @@
         "landed": 134,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 332,
+        "rows": 331,
         "scoreColumn": "Score",
-        "scored": 326,
+        "scored": 325,
         "selfRun": false,
         "supersededBy": null,
         "unit": "pct",
@@ -657,9 +657,9 @@
         "landed": 198,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 271,
+        "rows": 270,
         "scoreColumn": "Accuracy",
-        "scored": 257,
+        "scored": 256,
         "selfRun": false,
         "supersededBy": null,
         "unit": "pct",
@@ -1032,9 +1032,9 @@
         "landed": 47,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 35,
+        "rows": 34,
         "scoreColumn": "OPT@1 (hack-adjusted)",
-        "scored": 34,
+        "scored": 33,
         "selfRun": false,
         "supersededBy": null,
         "unit": "pct",
@@ -1587,9 +1587,9 @@
         "landed": 150,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 170,
+        "rows": 169,
         "scoreColumn": "Accuracy",
-        "scored": 166,
+        "scored": 165,
         "selfRun": false,
         "supersededBy": null,
         "unit": "pct",
@@ -1669,7 +1669,7 @@
         "landedModels": 134,
         "matchedModels": 96,
         "upstreamModels": 104,
-        "upstreamRows": 326
+        "upstreamRows": 325
       },
       "eci": {
         "landedModels": 241,
@@ -1961,46 +1961,46 @@
       "pricing.outputPerMTok": 654
     },
     "before": {
-      "contextWindow": 719,
-      "maxOutput": 685,
-      "modalities": 735,
-      "pricing.inputPerMTok": 540,
-      "pricing.outputPerMTok": 533
+      "contextWindow": 720,
+      "maxOutput": 686,
+      "modalities": 736,
+      "pricing.inputPerMTok": 541,
+      "pricing.outputPerMTok": 534
     },
     "bySource": {
       "contextWindow": {
         "litellm": 4,
-        "openrouter": 43,
+        "openrouter": 42,
         "vercel-gateway": 35
       },
       "maxOutput": {
         "litellm": 6,
-        "openrouter": 43,
+        "openrouter": 42,
         "vercel-gateway": 35
       },
       "modalities": {
-        "openrouter": 43,
+        "openrouter": 42,
         "vercel-gateway": 35
       },
       "pricing.cachedInputPerMTok": {
         "litellm": 59,
-        "openrouter": 28,
+        "openrouter": 27,
         "vercel-gateway": 14
       },
       "pricing.inputPerMTok": {
         "litellm": 80,
-        "openrouter": 30,
+        "openrouter": 29,
         "vercel-gateway": 13
       },
       "pricing.outputPerMTok": {
         "litellm": 78,
-        "openrouter": 30,
+        "openrouter": 29,
         "vercel-gateway": 13
       }
     },
     "liveModels": 813
   },
-  "generatedAt": "2026-12-24T07:52:21.882Z",
+  "generatedAt": "2026-12-24T19:40:36.457Z",
   "livebench": {
     "_note": "LiveBench 官方榜（Apache-2.0，本轮调研里许可证最干净的一份）。release 清单优先从上游仓库的 LIVE_BENCH_RELEASES 常量解析，解析失败才用内置兜底清单——写死清单意味着新 release 不会被自动发现，与「发布后无人维护」的承诺相悖。releasesSkipped 里是题目集换代之前的 release，跨那个断点分数不可比（中位差 27.6 分）。",
     "matchedModels": 133,
@@ -2093,11 +2093,11 @@
       "ok": true
     },
     "huggingface": {
-      "note": "请求 389 个开源模型，成功 388，失败 1",
+      "note": "请求 390 个开源模型，成功 389，失败 1",
       "ok": true
     },
     "litellm": {
-      "note": "7769 条（对话类 5326 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "note": "7773 条（对话类 5325 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
@@ -2109,11 +2109,11 @@
       "ok": true
     },
     "models.dev": {
-      "note": "models.json 735 条；api.json 330 provider / 10782 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
+      "note": "models.json 736 条；api.json 330 provider / 10803 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
       "ok": true
     },
     "openrouter": {
-      "note": "490 条；已剔除 artificial_analysis 229 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "note": "489 条；已剔除 artificial_analysis 228 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
