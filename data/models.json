@@ -1297,7 +1297,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-26T07:49:18.142Z",
+  "generatedAt": "2026-12-26T18:22:52.654Z",
   "models": [
     {
       "benchmarks": {
@@ -15605,7 +15605,7 @@
       "contextWindow": 1048576,
       "firstSeenAt": "2026-12-02T11:59:37.138Z",
       "id": "amazon/ergo-1.0",
-      "knowledgeCutoff": "2026-05",
+      "knowledgeCutoff": "2026-06",
       "license": null,
       "maxOutput": 131072,
       "modalities": {
@@ -42716,7 +42716,7 @@
         "totalB": 557.17
       },
       "pricing": {
-        "cachedInputPerMTok": 0.005,
+        "cachedInputPerMTok": 0.005969,
         "inputPerMTok": 0.2,
         "outputPerMTok": 0.7
       },
@@ -58513,6 +58513,79 @@
         }
       ],
       "slug": "inclusionai-ling-3-2-flash",
+      "trainingComputeFlop": null,
+      "vendorId": "inclusionai"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": true,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 1048576,
+      "firstSeenAt": "2026-12-26T18:22:52.654Z",
+      "id": "inclusionai/ling-3.3-flash",
+      "knowledgeCutoff": null,
+      "license": "MIT",
+      "maxOutput": 1048576,
+      "modalities": {
+        "input": [
+          "image",
+          "text",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Ling 3.3 Flash",
+      "openWeights": true,
+      "params": {
+        "activeB": null,
+        "confidence": "exact",
+        "totalB": 562.41
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.06,
+        "inputPerMTok": 0.3,
+        "outputPerMTok": 0.9
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "huggingface",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-26",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "inclusionai-ling-3-3-flash",
       "trainingComputeFlop": null,
       "vendorId": "inclusionai"
     },
@@ -109684,8 +109757,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.01,
-        "inputPerMTok": 0.1,
-        "outputPerMTok": 0.5
+        "inputPerMTok": 0.05275,
+        "outputPerMTok": 0.26375
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -109785,9 +109858,9 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": 0.005,
-        "inputPerMTok": 0.05,
-        "outputPerMTok": 0.25
+        "cachedInputPerMTok": 0.01,
+        "inputPerMTok": 0.05275,
+        "outputPerMTok": 0.26375
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -124833,43 +124906,43 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-26T07:49:18.142Z",
+      "fetchedAt": "2026-12-26T18:22:52.654Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-26T07:49:18.142Z",
+      "fetchedAt": "2026-12-26T18:22:52.654Z",
       "note": "ZIP 95 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 83 个；训练算力 362 行；去重后 465 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-26T07:49:18.142Z",
-      "note": "请求 390 个开源模型，成功 389，失败 1",
+      "fetchedAt": "2026-12-26T18:22:52.654Z",
+      "note": "请求 391 个开源模型，成功 390，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-26T07:49:18.142Z",
-      "note": "7917 条（对话类 5432 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-26T18:22:52.654Z",
+      "note": "7918 条（对话类 5433 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2026-12-26T07:49:18.142Z",
+      "fetchedAt": "2026-12-26T18:22:52.654Z",
       "note": "Apache-2.0 / DATASHEET 明文「no copyrights on the data」。采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25）；跳过题目集换代前的 5 个（2024-06-24, 2024-07-26, 2024-08-31, 2024-11-25, 2025-04-02）——实测跨这个断点同一模型的 Coding 分中位差 27.6 分，不可同池。",
       "ok": true
     },
     "lmarena": {
-      "fetchedAt": "2026-12-26T07:49:18.142Z",
+      "fetchedAt": "2026-12-26T18:22:52.654Z",
       "note": "7/7 个分榜，共 376 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-26T07:49:18.142Z",
-      "note": "models.json 736 条；api.json 330 provider / 10844 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
+      "fetchedAt": "2026-12-26T18:22:52.654Z",
+      "note": "models.json 737 条；api.json 330 provider / 10849 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-26T07:49:18.142Z",
-      "note": "491 条；已剔除 artificial_analysis 229 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-26T18:22:52.654Z",
+      "note": "495 条；已剔除 artificial_analysis 232 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -124878,7 +124951,7 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-26T07:49:18.142Z",
+      "fetchedAt": "2026-12-26T18:22:52.654Z",
       "note": "574 条（language 333 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
