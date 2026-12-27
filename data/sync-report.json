@@ -285,8 +285,8 @@
       "total": 871
     },
     "pricing.cachedInputPerMTok": {
-      "filled": 530,
-      "pct": 60.8,
+      "filled": 531,
+      "pct": 61,
       "total": 871
     },
     "pricing.inputPerMTok": {
@@ -1984,7 +1984,7 @@
       },
       "pricing.cachedInputPerMTok": {
         "litellm": 59,
-        "openrouter": 28,
+        "openrouter": 29,
         "vercel-gateway": 13
       },
       "pricing.inputPerMTok": {
@@ -2000,7 +2000,7 @@
     },
     "liveModels": 815
   },
-  "generatedAt": "2026-12-27T07:46:48.395Z",
+  "generatedAt": "2026-12-27T18:36:23.255Z",
   "livebench": {
     "_note": "LiveBench 官方榜（Apache-2.0，本轮调研里许可证最干净的一份）。release 清单优先从上游仓库的 LIVE_BENCH_RELEASES 常量解析，解析失败才用内置兜底清单——写死清单意味着新 release 不会被自动发现，与「发布后无人维护」的承诺相悖。releasesSkipped 里是题目集换代之前的 release，跨那个断点分数不可比（中位差 27.6 分）。",
     "matchedModels": 133,
@@ -2097,7 +2097,7 @@
       "ok": true
     },
     "litellm": {
-      "note": "7918 条（对话类 5433 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "note": "7931 条（对话类 5438 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
@@ -2109,7 +2109,7 @@
       "ok": true
     },
     "models.dev": {
-      "note": "models.json 737 条；api.json 330 provider / 10871 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
+      "note": "models.json 737 条；api.json 330 provider / 10872 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
       "ok": true
     },
     "openrouter": {
