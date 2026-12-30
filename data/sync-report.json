@@ -293,8 +293,8 @@
       "total": 872
     },
     "pricing.cachedInputPerMTok": {
-      "filled": 531,
-      "pct": 60.9,
+      "filled": 530,
+      "pct": 60.8,
       "total": 872
     },
     "pricing.inputPerMTok": {
@@ -303,8 +303,8 @@
       "total": 872
     },
     "pricing.outputPerMTok": {
-      "filled": 696,
-      "pct": 79.8,
+      "filled": 695,
+      "pct": 79.7,
       "total": 872
     },
     "releaseDate": {
@@ -1966,14 +1966,14 @@
       "maxOutput": 771,
       "modalities": 816,
       "pricing.inputPerMTok": 665,
-      "pricing.outputPerMTok": 656
+      "pricing.outputPerMTok": 655
     },
     "before": {
       "contextWindow": 722,
       "maxOutput": 687,
       "modalities": 738,
-      "pricing.inputPerMTok": 542,
-      "pricing.outputPerMTok": 535
+      "pricing.inputPerMTok": 540,
+      "pricing.outputPerMTok": 533
     },
     "bySource": {
       "contextWindow": {
@@ -1996,19 +1996,19 @@
         "vercel-gateway": 13
       },
       "pricing.inputPerMTok": {
-        "litellm": 80,
+        "litellm": 82,
         "openrouter": 30,
         "vercel-gateway": 13
       },
       "pricing.outputPerMTok": {
-        "litellm": 78,
+        "litellm": 79,
         "openrouter": 30,
         "vercel-gateway": 13
       }
     },
     "liveModels": 816
   },
-  "generatedAt": "2026-12-29T20:58:27.369Z",
+  "generatedAt": "2026-12-30T08:39:10.517Z",
   "livebench": {
     "_note": "LiveBench 官方榜（Apache-2.0，本轮调研里许可证最干净的一份）。release 清单优先从上游仓库的 LIVE_BENCH_RELEASES 常量解析，解析失败才用内置兜底清单——写死清单意味着新 release 不会被自动发现，与「发布后无人维护」的承诺相悖。releasesSkipped 里是题目集换代之前的 release，跨那个断点分数不可比（中位差 27.6 分）。",
     "matchedModels": 133,
@@ -2090,13 +2090,7 @@
       "zhipuai/glm-5.3-prime"
     ]
   },
-  "releaseDateConflicts": [
-    {
-      "from": "2023-11-06",
-      "id": "openai/gpt-4",
-      "to": "2023-03-14"
-    }
-  ],
+  "releaseDateConflicts": [],
   "sources": {
     "derived": {
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
@@ -2111,7 +2105,7 @@
       "ok": true
     },
     "litellm": {
-      "note": "7940 条（对话类 5443 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "note": "7946 条（对话类 5445 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
@@ -2123,7 +2117,7 @@
       "ok": true
     },
     "models.dev": {
-      "note": "models.json 738 条；api.json 330 provider / 10899 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
+      "note": "models.json 738 条；api.json 330 provider / 10888 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
       "ok": true
     },
     "openrouter": {
@@ -2254,7 +2248,5 @@
     "withFlop": 97
   },
   "vendorRegistrySource": "src/data/vendor-registry.ts",
-  "warnings": [
-    "1 个已存在模型的发布日期发生变化，已记入 data/sync-report.json 待审"
-  ]
+  "warnings": []
 }
