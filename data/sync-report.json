@@ -2008,7 +2008,7 @@
     },
     "liveModels": 818
   },
-  "generatedAt": "2026-12-30T20:27:07.217Z",
+  "generatedAt": "2026-12-31T08:36:28.721Z",
   "livebench": {
     "_note": "LiveBench 官方榜（Apache-2.0，本轮调研里许可证最干净的一份）。release 清单优先从上游仓库的 LIVE_BENCH_RELEASES 常量解析，解析失败才用内置兜底清单——写死清单意味着新 release 不会被自动发现，与「发布后无人维护」的承诺相悖。releasesSkipped 里是题目集换代之前的 release，跨那个断点分数不可比（中位差 27.6 分）。",
     "matchedModels": 133,
@@ -2105,7 +2105,7 @@
       "ok": true
     },
     "litellm": {
-      "note": "7946 条（对话类 5445 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "note": "7955 条（对话类 5451 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
@@ -2113,11 +2113,11 @@
       "ok": true
     },
     "lmarena": {
-      "note": "7/7 个分榜，共 377 条 Arena 分",
+      "note": "7/7 个分榜，共 379 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "note": "models.json 740 条；api.json 330 provider / 10895 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
+      "note": "models.json 740 条；api.json 330 provider / 10923 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
       "ok": true
     },
     "openrouter": {
@@ -2129,7 +2129,7 @@
       "ok": true
     },
     "vercel-gateway": {
-      "note": "574 条（language 331 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "note": "572 条（language 331 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
