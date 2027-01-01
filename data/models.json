@@ -783,7 +783,7 @@
     {
       "id": "mirrorcode",
       "inEci": true,
-      "models": 56,
+      "models": 57,
       "randomBaseline": 0,
       "releaseDate": "2026-06-26",
       "scoreCeiling": 100,
@@ -1297,7 +1297,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2027-01-01T08:55:07.373Z",
+  "generatedAt": "2027-01-01T21:00:40.521Z",
   "models": [
     {
       "benchmarks": {
@@ -4152,7 +4152,7 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.04,
-        "inputPerMTok": 0.08,
+        "inputPerMTok": 0.12,
         "outputPerMTok": 0.24
       },
       "provenance": {
@@ -5594,7 +5594,7 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.050113,
-        "inputPerMTok": 0.10869565,
+        "inputPerMTok": 0.11,
         "outputPerMTok": 0.5
       },
       "provenance": {
@@ -31708,7 +31708,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": false,
+        "promptCaching": true,
         "reasoning": true,
         "structuredOutput": null,
         "toolCall": true
@@ -31741,7 +31741,7 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": null,
+        "cachedInputPerMTok": 0.105,
         "inputPerMTok": 0.1,
         "outputPerMTok": 0.4
       },
@@ -31755,6 +31755,7 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "models.dev",
         "pricing.inputPerMTok": "models.dev",
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
@@ -36424,8 +36425,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.05977899,
-        "inputPerMTok": 1.35,
-        "outputPerMTok": 5.4
+        "inputPerMTok": 0.59778991,
+        "outputPerMTok": 2.39115964
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -38554,7 +38555,7 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.13,
-        "inputPerMTok": 0.2743,
+        "inputPerMTok": 0.273,
         "outputPerMTok": 0.41
       },
       "provenance": {
@@ -55912,9 +55913,9 @@
         "totalB": 31.27
       },
       "pricing": {
-        "cachedInputPerMTok": 0.029,
-        "inputPerMTok": 0.059,
-        "outputPerMTok": 0.098
+        "cachedInputPerMTok": 0.015,
+        "inputPerMTok": 0.029,
+        "outputPerMTok": 0.049
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -61091,9 +61092,9 @@
         "totalB": 8.03
       },
       "pricing": {
-        "cachedInputPerMTok": 0.025,
-        "inputPerMTok": 0.05,
-        "outputPerMTok": 0.08
+        "cachedInputPerMTok": 0.02448,
+        "inputPerMTok": 0.02,
+        "outputPerMTok": 0.05
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -66123,8 +66124,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 0.07,
-        "outputPerMTok": 0.14
+        "inputPerMTok": 0.125,
+        "outputPerMTok": 0.5
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -81531,7 +81532,7 @@
         "totalB": 31.58
       },
       "pricing": {
-        "cachedInputPerMTok": 0.012,
+        "cachedInputPerMTok": 0.025,
         "inputPerMTok": 0.05,
         "outputPerMTok": 0.2
       },
@@ -81548,7 +81549,7 @@
         "openWeights": "models.dev",
         "params.activeB": "derived",
         "params.totalB": "huggingface",
-        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.cachedInputPerMTok": "litellm",
         "pricing.inputPerMTok": "models.dev",
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
@@ -102231,7 +102232,7 @@
         "totalB": 114.66
       },
       "pricing": {
-        "cachedInputPerMTok": 0.0575,
+        "cachedInputPerMTok": 0.05,
         "inputPerMTok": 0.15,
         "outputPerMTok": 0.6
       },
@@ -102495,9 +102496,9 @@
         "totalB": 19.11
       },
       "pricing": {
-        "cachedInputPerMTok": 0.03,
+        "cachedInputPerMTok": 0.0275,
         "inputPerMTok": 0.05,
-        "outputPerMTok": 0.2
+        "outputPerMTok": 0.194
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -102716,7 +102717,7 @@
         "totalB": 19.11
       },
       "pricing": {
-        "cachedInputPerMTok": 0.09,
+        "cachedInputPerMTok": 0.07,
         "inputPerMTok": 0.07,
         "outputPerMTok": 0.2
       },
@@ -107557,6 +107558,75 @@
         "eci": null,
         "fiction_live": null,
         "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": true,
+        "reasoning": null,
+        "structuredOutput": null,
+        "toolCall": null
+      },
+      "coding": [],
+      "contextWindow": 1048576,
+      "firstSeenAt": "2027-01-01T21:00:40.521Z",
+      "id": "river/river-1-base",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 131072,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "River 1 Base",
+      "openWeights": null,
+      "params": {
+        "activeB": null,
+        "confidence": "estimated",
+        "sizeTier": 2,
+        "sizeTierBasis": "price",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.1,
+        "inputPerMTok": 1,
+        "outputPerMTok": 5
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "contextWindow": "openrouter",
+        "maxOutput": "openrouter",
+        "modalities": "openrouter",
+        "name": "derived",
+        "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "openrouter",
+        "pricing.inputPerMTok": "openrouter",
+        "pricing.outputPerMTok": "openrouter",
+        "releaseDate": "vercel-gateway",
+        "releaseDatePrecision": "vercel-gateway",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-31",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "river-river-1-base",
+      "trainingComputeFlop": null,
+      "vendorId": "river"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
         "swe_bench_pro": 59,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
@@ -110468,7 +110538,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.037,
         "inputPerMTok": 0.149,
-        "outputPerMTok": 1.546
+        "outputPerMTok": 1.547
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -123023,6 +123093,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "mirrorcode",
+          "score": 36.67,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "webdev_arena_elo",
           "score": 1508.29,
           "source": "epoch.ai",
@@ -123203,6 +123281,14 @@
           "score": 75.37,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/?release=2026-01-08",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "mirrorcode",
+          "score": 36.67,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -125280,43 +125366,43 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2027-01-01T08:55:07.373Z",
+      "fetchedAt": "2027-01-01T21:00:40.521Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2027-01-01T08:55:07.373Z",
+      "fetchedAt": "2027-01-01T21:00:40.521Z",
       "note": "ZIP 96 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 83 个；训练算力 362 行；去重后 467 个模型实体；合规拦截 3 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2027-01-01T08:55:07.373Z",
+      "fetchedAt": "2027-01-01T21:00:40.521Z",
       "note": "请求 395 个开源模型，成功 394，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2027-01-01T08:55:07.373Z",
+      "fetchedAt": "2027-01-01T21:00:40.521Z",
       "note": "8026 条（对话类 5517 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2027-01-01T08:55:07.373Z",
+      "fetchedAt": "2027-01-01T21:00:40.521Z",
       "note": "Apache-2.0 / DATASHEET 明文「no copyrights on the data」。采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25）；跳过题目集换代前的 5 个（2024-06-24, 2024-07-26, 2024-08-31, 2024-11-25, 2025-04-02）——实测跨这个断点同一模型的 Coding 分中位差 27.6 分，不可同池。",
       "ok": true
     },
     "lmarena": {
-      "fetchedAt": "2027-01-01T08:55:07.373Z",
+      "fetchedAt": "2027-01-01T21:00:40.521Z",
       "note": "7/7 个分榜，共 379 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2027-01-01T08:55:07.373Z",
-      "note": "models.json 741 条；api.json 330 provider / 10944 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
+      "fetchedAt": "2027-01-01T21:00:40.521Z",
+      "note": "models.json 741 条；api.json 330 provider / 10975 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2027-01-01T08:55:07.373Z",
-      "note": "489 条；已剔除 artificial_analysis 234 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2027-01-01T21:00:40.521Z",
+      "note": "490 条；已剔除 artificial_analysis 234 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -125325,8 +125411,8 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2027-01-01T08:55:07.373Z",
-      "note": "571 条（language 330 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2027-01-01T21:00:40.521Z",
+      "note": "572 条（language 331 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
@@ -126110,6 +126196,16 @@
       "motif": "wanderer",
       "name": "Ricursiveai",
       "nameZh": "Ricursiveai"
+    },
+    {
+      "accentColor": "#7c8da6",
+      "continent": "west",
+      "country": "ZZ",
+      "homepage": null,
+      "id": "river",
+      "motif": "wanderer",
+      "name": "River",
+      "nameZh": "River"
     },
     {
       "accentColor": "#ef4444",
