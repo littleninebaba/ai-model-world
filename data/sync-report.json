@@ -3,12 +3,12 @@
   "coding": {
     "_note": "ModelRecord.coding[] 的落地情况。一个赛制一条成绩，跨赛制永不混算。byLeague 是「该赛制覆盖了几个模型」，各赛制之间会重叠（一个模型可以有多条成绩）。flagship 是广场首屏当家门面的命中率——全站覆盖率会被长尾微调模型稀释，首屏才是用户真正看到的东西；without 如实列出仍然没有任何编程成绩的门面。modelsOnlyElo 是只有 WebDev Arena Elo、没有任何百分数成绩的模型：它们能排名，但读不出「解决了几成任务」，前端别把 Elo 塞进百分数的分位池。",
     "byAttribution": {
-      "third-party": 1077,
+      "third-party": 1075,
       "vendor-self-reported": 290
     },
     "byLeague": {
-      "aider_polyglot": 60,
-      "ale_bench": 170,
+      "aider_polyglot": 59,
+      "ale_bench": 169,
       "algotune": 27,
       "claw_eval": 6,
       "cursorbench": 15,
@@ -41,8 +41,8 @@
     },
     "byUnit": {
       "elo": 136,
-      "index": 197,
-      "pct": 1034
+      "index": 196,
+      "pct": 1033
     },
     "flagship": {
       "total": 42,
@@ -79,9 +79,9 @@
         "xiaomi/mimo-v2.6-pro-mopd"
       ]
     },
-    "liveModels": 819,
+    "liveModels": 818,
     "modelsOnlyElo": 31,
-    "modelsWithAny": 308
+    "modelsWithAny": 307
   },
   "codingLeaguesBlocked": {
     "_note": "通过了合规过滤、但因为口径不是「写代码 / 软件工程」而没有进入 coding[] 的榜单，以及因为血缘指向 Artificial Analysis / LMArena 而被拦掉的条数。逐条理由写在 scripts/sync/sources/models-dev.ts 的 CODING_LEAGUES 与 sources/epoch.ts 的 CODING_BENCHMARKS 上方。",
@@ -123,12 +123,12 @@
     "fromModelsDev": 741,
     "models": 875,
     "pendingDiscoveries": 84,
-    "promotedDiscoveries": 78,
+    "promotedDiscoveries": 77,
     "quickPromotedDiscoveries": 19,
     "releaseDateOutliersDropped": 13,
     "resurrected": 0,
-    "retiredThisRun": 56,
-    "retiredTotal": 56,
+    "retiredThisRun": 57,
+    "retiredTotal": 57,
     "vendors": 108
   },
   "coverage": {
@@ -293,8 +293,8 @@
       "total": 875
     },
     "pricing.cachedInputPerMTok": {
-      "filled": 530,
-      "pct": 60.6,
+      "filled": 529,
+      "pct": 60.5,
       "total": 875
     },
     "pricing.inputPerMTok": {
@@ -1962,11 +1962,11 @@
   "fallbackCoverage": {
     "_note": "models.dev 缺项时的兜底源贡献（存活模型口径）。before 是只认 models.dev 时的覆盖数，after 是兜底之后。仲裁顺序：定价 models.dev → LiteLLM → OpenRouter → Vercel；上下文 / 最大输出 / 模态 models.dev → OpenRouter → Vercel → LiteLLM。LiteLLM 只在第一方 provider 有条目、或所有托管商条目一致时才采信；图像/语音按张按分钟的价一律不折算。OpenRouter 的 benchmarks.* 已整段剔除，兜底只读 pricing / context_length / architecture。",
     "after": {
-      "contextWindow": 807,
-      "maxOutput": 773,
-      "modalities": 819,
-      "pricing.inputPerMTok": 667,
-      "pricing.outputPerMTok": 657
+      "contextWindow": 806,
+      "maxOutput": 772,
+      "modalities": 818,
+      "pricing.inputPerMTok": 666,
+      "pricing.outputPerMTok": 656
     },
     "before": {
       "contextWindow": 725,
@@ -1979,36 +1979,36 @@
       "contextWindow": {
         "litellm": 4,
         "openrouter": 42,
-        "vercel-gateway": 36
+        "vercel-gateway": 35
       },
       "maxOutput": {
         "litellm": 6,
         "openrouter": 42,
-        "vercel-gateway": 36
+        "vercel-gateway": 35
       },
       "modalities": {
         "openrouter": 42,
-        "vercel-gateway": 36
+        "vercel-gateway": 35
       },
       "pricing.cachedInputPerMTok": {
         "litellm": 60,
-        "openrouter": 28,
-        "vercel-gateway": 13
+        "openrouter": 27,
+        "vercel-gateway": 12
       },
       "pricing.inputPerMTok": {
-        "litellm": 83,
+        "litellm": 82,
         "openrouter": 30,
         "vercel-gateway": 13
       },
       "pricing.outputPerMTok": {
-        "litellm": 80,
+        "litellm": 79,
         "openrouter": 30,
         "vercel-gateway": 13
       }
     },
-    "liveModels": 819
+    "liveModels": 818
   },
-  "generatedAt": "2026-12-31T20:42:01.500Z",
+  "generatedAt": "2027-01-01T08:55:07.373Z",
   "livebench": {
     "_note": "LiveBench 官方榜（Apache-2.0，本轮调研里许可证最干净的一份）。release 清单优先从上游仓库的 LIVE_BENCH_RELEASES 常量解析，解析失败才用内置兜底清单——写死清单意味着新 release 不会被自动发现，与「发布后无人维护」的承诺相悖。releasesSkipped 里是题目集换代之前的 release，跨那个断点分数不可比（中位差 27.6 分）。",
     "matchedModels": 133,
@@ -2105,7 +2105,7 @@
       "ok": true
     },
     "litellm": {
-      "note": "7958 条（对话类 5454 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "note": "8026 条（对话类 5517 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
@@ -2117,7 +2117,7 @@
       "ok": true
     },
     "models.dev": {
-      "note": "models.json 741 条；api.json 330 provider / 10941 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
+      "note": "models.json 741 条；api.json 330 provider / 10944 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
       "ok": true
     },
     "openrouter": {
@@ -2129,7 +2129,7 @@
       "ok": true
     },
     "vercel-gateway": {
-      "note": "572 条（language 331 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "note": "571 条（language 330 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
@@ -2243,7 +2243,7 @@
         "xai/grok-4.7"
       ]
     },
-    "liveModels": 819,
+    "liveModels": 818,
     "upstreamRows": 362,
     "withFlop": 97
   },
